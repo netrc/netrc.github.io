@@ -1,0 +1,10 @@
+---
+title: "SpamSpamSpamSpam"
+date: 2005-10-13
+author: ric
+draft: false
+categories: [arts]
+layout: post
+---
+
+<p><a href="http://www.playbill.com/events/event_detail/5263.html">Spamalot</a> is great fun, though a badly fractured second act is almost a letdown. The inimitable Python film <a href="http://www.imdb.com/title/tt0071853/combined">"...and the Holy Grail"</a> has been transformed into broad slapstick on Broadway with extended music, etc by Eric Idle, and stuffed with visual humor by director Mike Nichols.</p><p>The good news, for Python fans, is that the critical scenes of dialogue translate quite well to the stage. In fact, hard to believe, a few, such as the "French Taunting" are actually better than in the film -- by the end of the taunting, the actors had the audience totally cracked up, a more effusive response than the filmed version has ever gotten. And for a good reason....the actors do their jobs well and are able to draw on the audiences' energy to build up the comedic potential far more than the static film could ever hope to do.</p><p>Another case in point:  The King of Swamp Castle's instructions to the guards is sheer Abbot &amp; Costello (or Morcomb&amp;Wise for the Brits) tomfoolery, that shoudln't really work at all. But, again given good performances (in this case helped out by David Hyde Pierce, as Guard  #1) and the ability to adjust the timing to the responses, the audience was rolling in the aisles laughing.</p><p>Unfortunately, by the second act, things get to be a bit dumbed-down - there's an unfunny song-and-dance as Sir Lancelot is outed (definitely not from the film) and the ending, rather than being an in-joke about film-making itself, revolves around the particular needs of getting the musical itself onto Broadway (where certain ethnic groups must be courted).</p><p>But all in all, great fun, and a surprisingly successful translation. (And the Playbill cast-list includes the complete cast and production info for the Finnish Moosical "Dik Od Triannenen Fol").</p>

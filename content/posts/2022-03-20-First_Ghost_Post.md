@@ -1,0 +1,10 @@
+---
+title: "First Ghost Post"
+date: 2022-03-20
+author: ric
+draft: false
+categories: [tech]
+layout: post
+---
+
+<p>Have again moved this blog to a new host, this time a free-tier serverless offering by <a href="https://fly.io">fly.io</a>. It's a <a href="https://ghost.org">Ghost</a>-based image running off a free 3GB persistent disk. If you care.</p><p>Given my lack of posting, as is usual, this is all more about the tech than any actual contribution to society. The original blog was run with <a href="https://movabletype.org/">MovableType</a> via good old <a href="https://cpanel-host.com/">Fanstatico</a> control panel at a fairly old-school ISP, <a href="https://hostmatters.com/">HostingMatters</a>; was there from something like 2003 to 2015 or so. Moved to the free-er world of <a href="https://netrc.github.io/">github pages</a> - that was great, except the UI wasn't that great and I just never wanted to learn the details of <a href="https://jekyllrb.com/">Jekyll-blogging</a> esp on top of Github continuous-deployment. (Easier with <a href="https://prose.io/">prose.io</a>, but that just meant some other oddities to learn. So, that lasted just 6-7 years.</p><p>With Ghost, have pretty nice UI for management, better RSS, better themes (which will be changing regularly, sorry), a cute subscription service for people who don't use RSS, and more. Might even spin one or two more up and run 'private' blogs/sites for various adventures, closed to the general public.</p><p>As an aside, I'm doing much the same thing with <a href="https://tiddlywiki.com/static/WebServer.html">TiddlyWiki5</a> on the side. But as much as I'm keen on it, it keeps disappointing in more advanced user-friendly features (and simple things like authentication and backup (in the server edition)). You can play around with tiddlywiki at <a href="https://tiddlyhost.com/">tiddlyhost</a>. Somewhere out there is the best GettingThingsDone system I've ever seen, used to be called 'cardo'. So good it was too horrible seeing how little I was getting done!</p><p>As we say, "more to come"</p>

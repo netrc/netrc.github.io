@@ -1,0 +1,10 @@
+---
+title: "Balcony Scene"
+date: 2004-12-07
+author: ric
+draft: false
+categories: [arts]
+layout: post
+---
+
+<p>Speaking of the Middle East (and of biopics), I attended the play <a href="http://www.ibdb.com/production.asp?id=13535">Golda's Balcony</a>, the life and times of Golda Meir. Fascinating, overwrought, well-done. This one-woman show stars Tovah Feldshuh as the Russian-born (oops, Ukrainian-born), Milwaukee-raised, eager socialist and Zionist, then Prime Minister of Israel.</p><p>The production is heavy on strobe lights and machine-gun sound effects -- not a light night at the theater at all. But then again, this is the story of the birth and subsequent continual struggle for existence of the Jewish state.</p><p>There's plenty of cross-cutting between Meir's failed marriage to her lukewarm-Zionist husband and her rise to power. I can't comment on the accuracy of some of the history or to Feldshus's characterization, but both strike me as reasonably true.</p><p>The critical moment is well-known: During the Yom Kippur was in 1973, Israel armed bombers with nuclear warheads to be used as a last resort. According to the play, this was more a game of chicken with the United States, in order to force Nixon to give up the necessary fighter planes with which Israel was able to achieve air dominance and carry the day. (Nixon, you might recall, had other things on his mind in '73).</p><p>And so a nation created to ensure no more genocide ("Never Again"!) was prepared to use nuclear weapons in its defense. Quite a paradox.</p><hr><p>Note the use of the <a href="http://www.ibdb.com/">Internet Broadway Database</a>. Modeled after the wodnerful <a href="http://www.imdb.org/">Internet Movie Database</a>, but without nearly as much info, at least yet. Still it's neat to see that the author of this play, <a href="http://www.ibdb.com/person.asp?ID=9133">William Gibson</a>, got his start on Broadway by writing <a href="http://www.ibdb.com/production.asp?ID=2759">The Miracle Worker </a>as his second play.</p>
