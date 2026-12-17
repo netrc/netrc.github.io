@@ -8,17 +8,19 @@
     {{ partial "nav.html" . }}
     <main>
       <article>
-        {{ if .IsHome }}
-        <h1>{{ site.Title }}</h1>
-        {{ else }}
-        <header class="site-header">
+        <header class="site-header{{ if .IsHome }} site-header-home{{ end }}">
+          {{ if .IsHome }}
+          <h1>{{ site.Title }}</h1>
+          {{ else }}
           <p class="subtitle"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></p>
+          {{ end }}
+          {{ partial "search-trigger.html" . }}
         </header>
-        {{ end }}
         {{ block "main" . }}{{ end }}
       </article>
     </main>
     {{ partial "recent-posts.html" . }}
   </div>
+  {{ partial "search-modal.html" . }}
 </body>
 </html>

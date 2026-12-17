@@ -1,0 +1,50 @@
+{{- $indexURL := "" -}}
+{{- with site.Home.OutputFormats.Get "json" -}}
+  {{- $indexURL = .RelPermalink -}}
+{{- end -}}
+<dialog
+  id="site-search-dialog"
+  class="site-search-dialog"
+  closedby="any"
+  aria-labelledby="site-search-heading"
+  data-index-url="{{ $indexURL }}"
+>
+  <div class="site-search-modal-header">
+    <h1 id="site-search-heading" class="site-search-heading">Search</h1>
+    <button
+      type="button"
+      class="site-search-close"
+      commandfor="site-search-dialog"
+      command="close"
+      aria-label="Close search"
+    >
+      <span aria-hidden="true">&times;</span>
+    </button>
+  </div>
+  <form class="site-search-form" role="search">
+    <label class="sr-only" for="site-search-input">Search article titles and full text</label>
+    <div class="site-search-field">
+      <svg class="site-search-icon" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="7" cy="7" r="4.8"/>
+        <path d="M10.7 10.7L14 14"/>
+      </svg>
+      <input
+        id="site-search-input"
+        class="site-search-input"
+        type="search"
+        name="q"
+        placeholder="Search titles and full text…"
+        autocomplete="off"
+        spellcheck="false"
+        autofocus
+      >
+    </div>
+  </form>
+  <p id="site-search-status" class="site-search-status" aria-live="polite"></p>
+  <ul id="site-search-results" class="site-search-results"></ul>
+  <p class="site-search-hints" aria-hidden="true">
+    <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> navigate</span>
+    <span><kbd>Enter</kbd> open</span>
+    <span><kbd>Esc</kbd> close</span>
+  </p>
+</dialog>

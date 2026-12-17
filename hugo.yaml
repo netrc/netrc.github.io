@@ -37,8 +37,12 @@ menus:
 pagination:
   pagerSize: 20
 
+outputFormats:
+  JSON:
+    baseName: search-index
+
 outputs:
-  home: [HTML, RSS]
+  home: [HTML, RSS, JSON]
 
 caches:
   images:

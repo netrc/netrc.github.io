@@ -1,0 +1,17 @@
+{{- $items := slice -}}
+{{- range where site.RegularPages "Section" "posts" -}}
+  {{- $plain := .Plain | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+  {{- $cats := slice -}}
+  {{- range .GetTerms "categories" -}}
+    {{- $cats = $cats | append .LinkTitle -}}
+  {{- end -}}
+  {{- $items = $items | append (dict
+    "title" .Title
+    "url" .RelPermalink
+    "date" (.Date.Format "2006-01-02")
+    "dateFormatted" (.Date.Format "January 2, 2006")
+    "categories" $cats
+    "content" $plain
+  ) -}}
+{{- end -}}
+{{- $items | jsonify -}}
