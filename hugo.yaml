@@ -52,3 +52,7 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+
+services:
+  googleAnalytics:
+    id: G-HVYPXXKL0Z

@@ -22,3 +22,6 @@
 {{- $js := . | minify | fingerprint }}
 <script type="module" src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" crossorigin="anonymous"></script>
 {{- end }}
+{{- if hugo.IsProduction }}
+{{- template "_internal/google_analytics.html" . }}
+{{- end }}
